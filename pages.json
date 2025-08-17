@@ -1,0 +1,60 @@
+{
+	"pages": [{
+		"path": "pages/index/index",
+		"style": {
+			"navigationBarTitleText": "uni-app",
+			"app-plus": {
+				"titleNView": {
+					"searchInput": {
+						"placeholder": "智能选股",
+						"disabled": true,
+						"borderRadius": "10px"
+					},
+					"buttons": [
+						{
+							"text": "登录",
+							"fontSize": "16px",
+							"float": "right"
+						}
+					]
+				}
+			}
+		}
+	},
+	{
+		"path": "pages/search/search",
+		"style": {
+			"navigationBarTitleText": "搜索",
+			"app-plus": {
+				"titleNView": {
+					"searchInput": {
+						"placeholder": "智能选股",
+						"autoFocus": true,
+						"borderRadius": "10px"
+					},
+					"buttons": [
+						{
+							"text": "搜索",
+							"fontSize": "16px"
+						}
+					]
+				}
+			}
+		}
+	}, {
+		"path": "pages/login/login",
+		"style": {
+			"navigationBarTitleText": "登录"
+		}
+	}],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "uni-app",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8",
+		"app-plus": {
+			"background": "#efeff4"
+		}
+	}
+	
+}
