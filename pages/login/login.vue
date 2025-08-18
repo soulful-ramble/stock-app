@@ -12,7 +12,7 @@
 	</view>
 </template>
 
-<script setup>
+<script setup lang='ts'>
 	import {
 		reactive,
 		ref
@@ -52,7 +52,7 @@
 		await login()
 	};
 	const login = async () => {
-		const res = await authStore.login({
+		await authStore.login({
 			username: formData.username,
 			password: formData.password,
 		})
@@ -61,7 +61,7 @@
 			title: "登录成功",
 			duration: 1000,
 		})
-		uni.navigateBack()
+		await uni.navigateBack()
 	}
 </script>
 

@@ -7,7 +7,8 @@ export const useAuthStore = defineStore('authStore', {
 		return { user: null };
 	},
 	actions: {
-		async login(username: string, password: string) {
+		async login(params: {username: string, password: string}) {
+			const {username, password} = params;
 			await auth.signIn({
 				username,
 				password
