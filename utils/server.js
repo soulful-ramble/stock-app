@@ -7,11 +7,11 @@ cloudbase.useAdapters(adapter, {
 	uni
 })
 
-export const app = cloudbase.init({
+export const tcb = cloudbase.init({
 	env: "stock-4gjr4x3z67a7ffba", // 替换为你的云开发环境 ID
 	clientId: "stock-4gjr4x3z67a7ffba", // 替换为你的云开发环境 ID
 });
-export const auth = app.auth({
+export const auth = tcb.auth({
 	persistence: "local",
 });
 

@@ -1,27 +1,46 @@
 <template>
 	<view class="container">
 		<ShowLoginState></ShowLoginState>
-		<view class="intro">本项目已包含uni ui组件，无需import和注册，可直接使用。在代码区键入字母u，即可通过代码助手列出所有可用组件。光标置于组件名称处按F1，即可查看组件文档。</view>
-		<text class="intro">详见：</text>
-		<uni-link :href="href" :text="href"></uni-link>
-		<uni-calendar></uni-calendar>
+		<uni-notice-bar text="TODO 先把接口的类型搞过来，最好一键生成"></uni-notice-bar>
+		<view>首页放概念聚合列表，如液冷服务器</view>
+		<uni-data-select :localdata="dayOptions" v-model="day" @change="handleSelect"></uni-data-select>
+		<uni-card title="热门概念1">
+			1321
+		</uni-card>
 	</view>
 </template>
 
-<script>
+<script lang="ts">
 	import ShowLoginState from '@/components/ShowLoginState.vue'
-	
+
 	export default {
 		data() {
 			return {
-				href: 'https://uniapp.dcloud.io/component/README?id=uniui'
+				day: 5,
+				dayOptions: [{
+					value: 5,
+					text: '5天热门概念'
+				}, 
+				{
+					value: 6,
+					text: '6天热门概念'
+				}, 
+				{
+					value: 7,
+					text: '7天热门概念'
+				}]
 			}
 		},
 		components: {
 			ShowLoginState
 		},
 		methods: {
-
+			async fetchHotConcepts() {
+				return []
+			},
+			handleSelect(v: number) {
+				console.log(v)
+			}
 		},
 		onNavigationBarSearchInputClicked() {
 			uni.navigateTo({
@@ -30,7 +49,7 @@
 		},
 		onNavigationBarButtonTap() {
 			uni.navigateTo({
-				url:"/pages/login/login"
+				url: "/pages/login/login"
 			})
 		}
 	}
