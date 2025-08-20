@@ -7,6 +7,7 @@
 
 <script lang="ts">
 	import { tcb } from '../../utils/server';
+	import { FunctionSmartStockPickingResponse } from "@soulful-ramble/utils"
 
 	export default {
 		data() {
@@ -21,7 +22,9 @@
 			await uni.showToast({
 				title: "正在搜索",
 				icon: "loading",
+				duration: 10 * 1000
 			})
+
 
 			const res = await tcb.callFunction({
 				name: 'smartStockPicking',
@@ -31,7 +34,11 @@
 				}
 			})
 
-			console.log('res', res)
+			const result : FunctionSmartStockPickingResponse = res.result;
+			console.log('result', result)
+
+			uni.hideToast()
+
 		},
 
 		onNavigationBarSearchInputChanged(e) {

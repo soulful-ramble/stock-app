@@ -11,6 +11,7 @@
   "description": "",
   "dependencies": {
     "@cloudbase/adapter-uni-app": "^1.0.0-beta.4",
-    "@cloudbase/js-sdk": "^2.21.0"
+    "@cloudbase/js-sdk": "^2.21.0",
+    "@soulful-ramble/utils": "^1.0.2"
   }
 }

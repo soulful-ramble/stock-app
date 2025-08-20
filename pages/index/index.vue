@@ -3,7 +3,9 @@
 		<ShowLoginState></ShowLoginState>
 		<uni-notice-bar text="TODO 先把接口的类型搞过来，最好一键生成"></uni-notice-bar>
 		<view>首页放概念聚合列表，如液冷服务器</view>
-		<uni-data-select :localdata="dayOptions" v-model="day" @change="handleSelect"></uni-data-select>
+		<view style="width: 300rpx;">
+			<uni-data-select :localdata="dayOptions" v-model="day" @change="handleSelect" :clear="false"></uni-data-select>
+		</view>
 		<uni-card title="热门概念1">
 			1321
 		</uni-card>
